@@ -1,0 +1,125 @@
+﻿@page "/"
+@inject NavigationManager Navigation
+
+<div class="page-wrapper">
+
+    <nav class="navbar">
+        <div class="navbar-brand">
+            <i class="bi bi-fork-knife"></i>
+            <span class="brand-name">RecipeAI</span>
+        </div>
+        <div class="navbar-actions">
+            <button class="btn-outline" @onclick='() => Navigation.NavigateTo("/login")'>Log in</button>
+            <button class="btn-primary" @onclick='() => Navigation.NavigateTo("/register")'>Sign up</button>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <span class="badge">AI-powered recipe management</span>
+        <h1>Save, find and create recipes you love</h1>
+        <p class="hero-subtitle">Collect all your favourite recipes in one place. Let AI help you generate new recipes, adapt ingredients and create shopping lists.</p>
+        <div class="hero-actions">
+            <button class="btn-primary" @onclick='() => Navigation.NavigateTo("/register")'>Get started for free</button>
+            <button class="btn-outline">See examples</button>
+        </div>
+    </section>
+
+    <div class="content-on-image">
+        <div class="content-wrapper">
+
+            <section class="import-section">
+                <div class="import-card">
+                    <div class="import-header">
+                        <p class="import-title">Import recipes from the web</p>
+                    </div>
+                    <p class="import-desc">Paste a link from any recipe website – AI will fetch and save the recipe automatically.</p>
+                    <div class="import-input-row">
+                        <input type="text" placeholder="https://www.allrecipes.com/recipe/..." class="import-input" />
+                        <button class="btn-blue">Import</button>
+                    </div>
+                    <p class="import-hint">Works with AllRecipes, BBC Good Food, Tasty, Food Network and more</p>
+                </div>
+            </section>
+
+            <section class="features-section">
+                <p class="section-label">Features</p>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon green">
+                            <i class="bi bi-bookmark-fill"></i>
+                        </div>
+                        <p class="feature-title">Save recipes</p>
+                        <p class="feature-desc">Collect all your recipes in one place</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon blue">
+                            <i class="bi bi-stars"></i>
+                        </div>
+                        <p class="feature-title">AI generate</p>
+                        <p class="feature-desc">Describe what you want to cook, AI creates the recipe</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon amber">
+                            <i class="bi bi-search"></i>
+                        </div>
+                        <p class="feature-title">Smart search</p>
+                        <p class="feature-desc">Find recipes based on ingredients you have at home</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon coral">
+                            <i class="bi bi-globe"></i>
+                        </div>
+                        <p class="feature-title">Import</p>
+                        <p class="feature-desc">Fetch recipes directly from any website</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon purple">
+                            <i class="bi bi-cart-fill"></i>
+                        </div>
+                        <p class="feature-title">Shopping list</p>
+                        <p class="feature-desc">Generate a shopping list from your recipes</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="examples-section">
+                <p class="section-label">Example recipes</p>
+                <div class="examples-grid">
+                    <div class="example-card">
+                        <div class="example-img">
+                            <img src="https://images.unsplash.com/photo-1612874742237-6526221588e3?w=400&h=160&fit=crop" alt="Pasta Carbonara" />
+                        </div>
+                        <p class="example-title">Pasta Carbonara</p>
+                        <p class="example-meta">30 min · 4 servings</p>
+                    </div>
+                    <div class="example-card">
+                        <div class="example-img">
+                            <img src="https://images.unsplash.com/photo-1550304943-4f24f54ddde9?w=400&h=160&fit=crop" alt="Caesar Salad" />
+                        </div>
+                        <p class="example-title">Caesar Salad</p>
+                        <p class="example-meta">15 min · 2 servings</p>
+                    </div>
+                    <div class="example-card">
+                        <div class="example-img">
+                            <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=400&h=160&fit=crop" alt="Chicken Stew" />
+                        </div>
+                        <p class="example-title">Chicken Stew</p>
+                        <p class="example-meta">45 min · 4 servings</p>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <section class="cta-section">
+        <p class="cta-subtitle">Ready to get started?</p>
+        <button class="btn-primary" @onclick='() => Navigation.NavigateTo("/register")'>Sign up for free</button> 
+        <p class="cta-login">Already have an account? <a href="/login">Log in here</a></p>
+    </section>
+
+</div>
+
+@code {
+
+}

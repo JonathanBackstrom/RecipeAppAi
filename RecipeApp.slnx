@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="1. Domain/1. Domain.csproj" />
+  <Project Path="2. Application/2. Application.csproj" />
+  <Project Path="3. Infrastructure/3. Infrastructure.csproj" />
+  <Project Path="RecipeApp/RecipeApp.Client/RecipeApp.Client.csproj" />
+  <Project Path="RecipeApp/RecipeApp/RecipeApp.csproj" />
+</Solution>
