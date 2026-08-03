@@ -137,11 +137,15 @@
 
     private List<string> errors = new();
 
+    // No initializer here: a form post overwrites the property, so it is seeded in
+    // OnInitialized instead (BL0008).
     [SupplyParameterFromForm]
-    private InputModel Input { get; set; } = new();
+    private InputModel Input { get; set; } = default!;
 
     [SupplyParameterFromQuery]
     private string? ReturnUrl { get; set; }
+
+    protected override void OnInitialized() => Input ??= new();
 
     private async Task RegisterUser()
     {
