@@ -17,8 +17,8 @@
                     </form>
                 </Authorized>
                 <NotAuthorized>
-                    <button class="btn-outline" @onclick='() => Navigation.NavigateTo("/login")'>Log in</button>
-                    <button class="btn-primary" @onclick='() => Navigation.NavigateTo("/register")'>Sign up</button>
+                    <button class="btn-outline" @onclick='() => Navigation.NavigateTo("/login", forceLoad: true)'>Log in</button>
+                    <button class="btn-primary" @onclick='() => Navigation.NavigateTo("/register", forceLoad: true)'>Sign up</button>
                 </NotAuthorized>
             </AuthorizeView>
         </div>
@@ -29,7 +29,7 @@
         <h1>Save, find and create recipes you love</h1>
         <p class="hero-subtitle">Collect all your favourite recipes in one place. Let AI help you generate new recipes, adapt ingredients and create shopping lists.</p>
         <div class="hero-actions">
-            <button class="btn-primary" @onclick='() => Navigation.NavigateTo("/register")'>Get started for free</button>
+            <button class="btn-primary" @onclick='() => Navigation.NavigateTo("/register", forceLoad: true)'>Get started for free</button>
             <button class="btn-outline">See examples</button>
         </div>
     </section>
@@ -124,7 +124,7 @@
 
     <section class="cta-section">
         <p class="cta-subtitle">Ready to get started?</p>
-        <button class="btn-primary" @onclick='() => Navigation.NavigateTo("/register")'>Sign up for free</button> 
+        <button class="btn-primary" @onclick='() => Navigation.NavigateTo("/register", forceLoad: true)'>Sign up for free</button> 
         <p class="cta-login">Already have an account? <a href="/login">Log in here</a></p>
     </section>
 
