@@ -9,8 +9,18 @@
             <span class="brand-name">RecipeAI</span>
         </div>
         <div class="navbar-actions">
-            <button class="btn-outline" @onclick='() => Navigation.NavigateTo("/login")'>Log in</button>
-            <button class="btn-primary" @onclick='() => Navigation.NavigateTo("/register")'>Sign up</button>
+            <AuthorizeView>
+                <Authorized>
+                    <span class="navbar-user">@context.User.Identity?.Name</span>
+                    <form action="/Account/Logout" method="post">
+                        <button type="submit" class="btn-outline">Log out</button>
+                    </form>
+                </Authorized>
+                <NotAuthorized>
+                    <button class="btn-outline" @onclick='() => Navigation.NavigateTo("/login")'>Log in</button>
+                    <button class="btn-primary" @onclick='() => Navigation.NavigateTo("/register")'>Sign up</button>
+                </NotAuthorized>
+            </AuthorizeView>
         </div>
     </nav>
 

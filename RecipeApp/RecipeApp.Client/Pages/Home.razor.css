@@ -33,7 +33,13 @@
 
 .navbar-actions {
     display: flex;
+    align-items: center;
     gap: 0.5rem;
+}
+
+.navbar-user {
+    font-size: 0.9rem;
+    color: #5F5E5A;
 }
 
 .btn-primary {
